@@ -47,11 +47,8 @@ The project includes a **landing page**, **contact form UI**, and a **bonus real
 
 ## 🔗 **Live Demo**
 
-*(Add your deployed link here after hosting on GitHub Pages / Vercel / Netlify)*
-Example:
-
 ```
-https://your-username.github.io/cancer-awareness
+https://cancer-awareness-webpage.vercel.app/
 ```
 
 ---
